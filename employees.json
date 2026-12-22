@@ -1,0 +1,72 @@
+[
+    {
+        "employee_id": "101",
+        "name": "Sarah",
+        "department": "HR",
+        "designation": "Manager",
+        "basic_salary": 30000.0
+    },
+    {
+        "employee_id": "102",
+        "name": "Anu",
+        "department": "IT",
+        "designation": "Developer",
+        "basic_salary": 25000.0
+    },
+    {
+        "employee_id": "103",
+        "name": "Rahul",
+        "department": "HR",
+        "designation": "Employee",
+        "basic_salary": 15000.0
+    },
+    {
+        "employee_id": "104",
+        "name": "meera",
+        "department": "HR",
+        "designation": "Manager",
+        "basic_salary": 10000.0
+    },
+    {
+        "employee_id": "105",
+        "name": "Arjun",
+        "department": "IT",
+        "designation": "Developer",
+        "basic_salary": 35000.0
+    },
+    {
+        "employee_id": "106",
+        "name": "Sneha",
+        "department": "Finance",
+        "designation": "Manager",
+        "basic_salary": 40000.0
+    },
+    {
+        "employee_id": "107",
+        "name": "Neha",
+        "department": "Sales",
+        "designation": "Employee",
+        "basic_salary": 22000.0
+    },
+    {
+        "employee_id": "108",
+        "name": "Jo",
+        "department": "IT",
+        "designation": "Developer",
+        "basic_salary": 32000.0
+    },
+    {
+        "employee_id": "109",
+        "name": "Diya",
+        "department": "HR",
+        "designation": "Employee",
+        "basic_salary": 21000.0
+    },
+    {
+        "employee_id": "110",
+        "name": "kiran",
+        "department": "Finance",
+        "designation": "Manager",
+        "basic_salary": 42000.0
+    }
+]
